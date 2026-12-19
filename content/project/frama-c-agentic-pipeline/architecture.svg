@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Frama-C Agentic Pipeline architecture">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2239"/>
+      <stop offset="100%" stop-color="#051322"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#e2e8f0">
+    <text x="48" y="58" font-size="22" font-weight="700" fill="#f59e0b">FRAMA-C-AGENTIC-PIPELINE</text>
+    <text x="48" y="84" font-size="14" fill="#94a3b8">Isolated Multi-Agent Hybrid Fuzzing &amp; Deductive Verification (Phases 0-4)</text>
+    <rect x="48" y="122" width="154" height="110" rx="8" fill="#0f2f4d" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="62" y="152" font-size="14" font-weight="700" fill="#f8fafc">Phase 0</text>
+    <text x="62" y="176" font-size="12" fill="#94a3b8">bear build</text>
+    <text x="62" y="196" font-size="12" fill="#94a3b8">DAG + trust</text>
+    <text x="62" y="216" font-size="12" fill="#94a3b8">MetAcsl L1-L6</text>
+    <rect x="230" y="122" width="154" height="110" rx="8" fill="#0f2f4d" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="244" y="152" font-size="14" font-weight="700" fill="#f8fafc">Phase 1-2</text>
+    <text x="244" y="176" font-size="12" fill="#94a3b8">Smoke Gate</text>
+    <text x="244" y="196" font-size="12" fill="#94a3b8">ASan + E-ACSL</text>
+    <text x="244" y="216" font-size="12" fill="#94a3b8">Sharded Eva</text>
+    <rect x="412" y="122" width="154" height="110" rx="8" fill="#0f2f4d" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="426" y="152" font-size="14" font-weight="700" fill="#f8fafc">Crash Gate</text>
+    <text x="426" y="176" font-size="12" fill="#94a3b8">Fresh Verifier</text>
+    <text x="426" y="196" font-size="12" fill="#94a3b8">Circuit Breaker</text>
+    <text x="426" y="216" font-size="12" fill="#94a3b8">Sandbox Replay</text>
+    <rect x="594" y="122" width="158" height="110" rx="8" fill="#0f2f4d" stroke="#34d399" stroke-width="1.5"/>
+    <text x="608" y="152" font-size="14" font-weight="700" fill="#f8fafc">Phase 3-4</text>
+    <text x="608" y="176" font-size="12" fill="#94a3b8">WP Swarm</text>
+    <text x="608" y="196" font-size="12" fill="#94a3b8">Dual-Oracle</text>
+    <text x="608" y="216" font-size="12" fill="#94a3b8">SARIF + Ledger</text>
+    <rect x="48" y="274" width="704" height="118" rx="8" fill="#0f2f4d" stroke="#64748b" stroke-width="1.5"/>
+    <text x="68" y="308" font-size="15" font-weight="700" fill="#f8fafc">Containment &amp; Anti-Hallucination Controls</text>
+    <text x="68" y="334" font-size="13" fill="#94a3b8">--network none | --cap-drop ALL | read-only /target | sandbox_exec.py rlimits</text>
+    <text x="68" y="356" font-size="13" fill="#94a3b8">E-ACSL corpus guardrail + WP Typed/Bytes + smoke tests + Adversarial Breakers</text>
+    <text x="68" y="378" font-size="13" fill="#94a3b8">20 confirmed OSS C bugs (minmea, QCBOR, CryptoLib, libmnl) + 39+ Frama-C reports</text>
+  </g>
+</svg>

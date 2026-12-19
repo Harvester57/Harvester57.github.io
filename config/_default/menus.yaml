@@ -13,9 +13,12 @@ main:
 - name: Publications
   url: /#publication
   weight: 12
+- name: Writing
+  url: /#post
+  weight: 13
 - name: Projects
   url: /#project
-  weight: 13
+  weight: 14
 
 # - name: Talks
 #   url: /#talks

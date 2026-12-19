@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Frama-C-Verification four-layer Rocq 9.2 and CompCert 3.18 architecture">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2239"/>
+      <stop offset="100%" stop-color="#051322"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#e2e8f0">
+    <text x="48" y="58" font-size="22" font-weight="700" fill="#38bdf8">FRAMA-C-VERIFICATION</text>
+    <text x="48" y="84" font-size="14" fill="#94a3b8">51 Stages | 16,826 Statements | 0 Admitted | Rocq 9.2 + CompCert 3.18</text>
+    <rect x="48" y="114" width="704" height="58" rx="8" fill="#0f2f4d" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="68" y="140" font-size="15" font-weight="700" fill="#f8fafc">1. Formal Domain Proofs (wf + gamma)</text>
+    <text x="68" y="160" font-size="13" fill="#94a3b8">Concretization soundness across Eva, WP, E-ACSL, CIL, RTE, and Kernel</text>
+    <rect x="48" y="190" width="704" height="58" rx="8" fill="#0f2f4d" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="68" y="216" font-size="15" font-weight="700" fill="#f8fafc">2. Formal Negative Witnesses</text>
+    <text x="68" y="236" font-size="13" fill="#94a3b8">refute_buggy_* + fixed_*_satisfies_spec | 406 tier-cli stock Frama-C reproducers</text>
+    <rect x="48" y="266" width="704" height="58" rx="8" fill="#0f2f4d" stroke="#34d399" stroke-width="1.5"/>
+    <text x="68" y="292" font-size="15" font-weight="700" fill="#f8fafc">3. Direct Upstream CompCert 3.18 Bridges + fc-certc + wp-why3-proofcheck</text>
+    <text x="68" y="312" font-size="13" fill="#94a3b8">Integers / Floats / Memory / ClightBigstep | 12/12 canonical .mlw theories</text>
+    <rect x="48" y="342" width="704" height="58" rx="8" fill="#0f2f4d" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="68" y="368" font-size="15" font-weight="700" fill="#f8fafc">4. Pure OCaml 5.5 Extraction + Deterministic Ledger</text>
+    <text x="68" y="388" font-size="13" fill="#94a3b8">649 Class A live ops | 0.96x core-eva-rte median wall-time (19 C targets)</text>
+  </g>
+</svg>
