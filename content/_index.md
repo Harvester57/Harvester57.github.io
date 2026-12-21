@@ -20,7 +20,7 @@ sections:
 
         I currently work at the [European Space Agency](https://www.esa.int/), as a cybersecurity engineer for the Galileo programme, specifically for the [Galileo Mission Segment (GMS)](https://gssc.esa.int/navipedia/index.php/Galileo_Ground_Segment#Galileo_Mission_Segment_(GMS)).
 
-        Outside work, I build open-source formal-verification infrastructure around Frama-C, Rocq `9.2`, and CompCert `3.18`, end-to-end verified C99 cryptographic implementations, and isolated multi-agent verification pipelines.
+        Outside work, I build open-source formal-verification infrastructure around Frama-C, Rocq 9.2, and CompCert 3.18, end-to-end verified C99 cryptographic implementations, and isolated multi-agent verification pipelines.
 
         ### Experience and education summary
 
