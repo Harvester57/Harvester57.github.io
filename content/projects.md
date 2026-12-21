@@ -12,7 +12,7 @@ sections:
   - block: collection
     content:
       title: Personal projects
-      text: Here are a selection of projects that I am currently working on (sorry for the AI-slop pictures, I'm very bad at designing cute stuff).
+      text: Open-source formal-verification toolchains, verified C99 cryptographic case studies, autonomous verification pipelines, and platform hardening utilities.
       count: 0
       filters:
         folders:

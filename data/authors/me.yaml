@@ -5,10 +5,8 @@
   "given": "Florian"
   "family": "Stosse"
 "is_owner": true
-"status":
-  "icon": "🚀"
 "role": "Cybersecurity engineer"
-"bio": "Cybersecurity engineer at the European Space Agency, specializing in space systems security, embedded platform hardening, and software security defenses."
+"bio": "Cybersecurity engineer at the European Space Agency, specializing in space systems security, embedded platform hardening, formal verification (Frama-C, Rocq, CompCert), and autonomous security verification systems."
 "affiliations":
 - "name": "European Space Agency - Galileo"
   "url": "https://www.esa.int/Applications/Satellite_navigation/Galileo/What_is_Galileo"
@@ -27,9 +25,11 @@
 - "icon": "academicons/google-scholar"
   "url": "https://scholar.google.fr/citations?user=npZjhNgAAAAJ"
 "interests":
-- "Cybersecurity"
+- "Formal verification (Frama-C, Rocq, CompCert)"
+- "Agentic security & verification systems"
+- "Space systems security"
+- "Embedded & Windows platform hardening"
 - "CI/CD / DevSecOps"
-- "Windows security & hardening"
 "education":
 - "institution": "ESIEA, Paris, France"
   "degree": "Master of Science - Computer Science"
@@ -64,7 +64,7 @@
 - "role": "Cybersecurity engineer"
   "org": "Safran Data Systems"
   "start": "2019-06-01"
-  "end": "2024-12-31"
+  "end": "2023-12-31"
   "summary": "Security engineering for the « Space & Communications » business unit at Safran Data Systems (subsidiary of Safran Electronics & Defense).
 
 

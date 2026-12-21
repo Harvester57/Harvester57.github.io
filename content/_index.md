@@ -20,6 +20,8 @@ sections:
 
         I currently work at the [European Space Agency](https://www.esa.int/), as a cybersecurity engineer for the Galileo programme, specifically for the [Galileo Mission Segment (GMS)](https://gssc.esa.int/navipedia/index.php/Galileo_Ground_Segment#Galileo_Mission_Segment_(GMS)).
 
+        Outside work, I build open-source formal-verification infrastructure around Frama-C, Rocq `9.2`, and CompCert `3.18`, end-to-end verified C99 cryptographic implementations, and isolated multi-agent verification pipelines.
+
         ### Experience and education summary
 
         I previously worked at [Safran Data Systems](https://www.safran-group.com/companies/safran-data-systems), in the Space & Communications business unit. I focused on hardening and securing our embedded Windows 7 and 10/11 platforms (Cortex family of TT&C and high data rate receivers), among other cool things :)
@@ -62,11 +64,26 @@ sections:
         exclude_featured: false
     design:
       view: citation
+  # Uncomment once draft posts under content/post/ are published:
+  # - block: collection
+  #   id: post
+  #   content:
+  #     title: Technical writing
+  #     text: "Deep dives on formal verification of static analyzers, verified C99 cryptography, RL evaluation benchmarks, and multi-agent verification governance."
+  #     count: 6
+  #     filters:
+  #       folders:
+  #         - post
+  #       exclude_featured: false
+  #     order: desc
+  #   design:
+  #     view: article-grid
+  #     columns: 3
   - block: collection
     id: project
     content:
       title: Personal projects
-      text: Here are a selection of projects that I am currently working on (sorry for the AI-slop pictures, I'm very bad at designing cute stuff).
+      text: Open-source formal-verification toolchains, verified C99 cryptographic case studies, autonomous verification pipelines, and platform hardening utilities.
       count: 0
       filters:
         folders:
@@ -74,43 +91,4 @@ sections:
     design:
       view: article-grid
       columns: 4
-  # - block: collection
-  #   id: talks
-  #   content:
-  #     title: Recent & Upcoming Talks
-  #     filters:
-  #       folders:
-  #         - event
-  #   design:
-  #     view: article-grid
-  #     columns: 1
-  # - block: collection
-  #   id: news
-  #   content:
-  #     title: Recent News
-  #     subtitle: ''
-  #     text: ''
-  #     # Page type to display. E.g. post, talk, publication...
-  #     page_type: post
-  #     # Choose how many pages you would like to display (0 = all pages)
-  #     count: 5
-  #     # Filter on criteria
-  #     filters:
-  #       author: ""
-  #       category: ""
-  #       tag: ""
-  #       exclude_featured: false
-  #       exclude_future: false
-  #       exclude_past: false
-  #       publication_type: ""
-  #     # Choose how many pages you would like to offset by
-  #     offset: 0
-  #     # Page order: descending (desc) or ascending (asc) date.
-  #     order: desc
-  #   design:
-  #     # Choose a layout view
-  #     view: date-title-summary
-  #     # Reduce spacing
-  #     spacing:
-  #       padding: [0, 0, 0, 0]
 ---
