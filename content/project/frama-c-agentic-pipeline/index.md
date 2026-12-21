@@ -13,9 +13,6 @@ links:
   - icon: brands/github
     name: Code
     url: https://github.com/Harvester57/Frama-C-agentic-pipeline
-  - icon: hero/document-text
-    name: Governance
-    url: /post/governing-autonomous-verification-agents/
 ---
 
 ![Frama-C Agentic Pipeline architecture](architecture.svg)

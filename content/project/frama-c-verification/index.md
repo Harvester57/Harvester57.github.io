@@ -13,9 +13,6 @@ links:
   - icon: brands/github
     name: Code
     url: https://github.com/Harvester57/Frama-C-verification
-  - icon: hero/document-text
-    name: Write-up
-    url: /post/verifying-the-verifier-and-agentic-c-assurance/
 ---
 
 ![Frama-C-Verification four-layer Rocq 9.2 and CompCert 3.18 architecture](architecture.svg)

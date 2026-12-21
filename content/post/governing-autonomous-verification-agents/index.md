@@ -3,6 +3,7 @@ title: "Governing Autonomous Verification Agents: Containment, Ledgers, and Anti
 subtitle: "An enterprise architecture distilled from running multi-agent C verification and Rocq proof pipelines across real-world codebases."
 summary: "How to govern autonomous engineering and security agents without relying on model self-restraint: hardened container boundaries, schema-validated deterministic ledgers, Dual-Oracle anti-hallucination gates, independent verification and circuit breakers, and file-disjoint worktree isolation."
 date: 2026-12-18
+draft: true
 authors:
   - me
 tags:

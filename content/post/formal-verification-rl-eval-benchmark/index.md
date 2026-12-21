@@ -3,6 +3,7 @@ title: "An Open Formal-Verification Benchmark and RL Environment for Frontier Mo
 subtitle: "Four non-gameable evaluation tracks built on verified Frama-C, Rocq 9.2, CompCert 3.18, and six C99 cryptographic case studies—with deterministic binary oracles and zero LLM-as-judge."
 summary: "A concrete proposal to package four open-source formal-verification repositories into a four-track benchmark and RL verification environment covering zero-ACSL C bug hunting, Dual-Oracle ACSL synthesis, Rocq negative-witness proving, and end-to-end verified cryptography with 3-architecture CompCert translation validation."
 date: 2026-12-19T12:00:00Z
+draft: true
 authors:
   - me
 tags:

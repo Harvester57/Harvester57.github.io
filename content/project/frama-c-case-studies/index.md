@@ -14,9 +14,6 @@ links:
   - icon: brands/github
     name: Code
     url: https://github.com/Harvester57/Frama-C-case-studies
-  - icon: hero/document-text
-    name: Benchmark
-    url: /post/formal-verification-rl-eval-benchmark/
 ---
 
 ![Frama-C Cryptographic Case Studies six-pillar architecture](architecture.svg)

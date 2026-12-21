@@ -3,6 +3,7 @@ title: "Verifying the Verifier: Machine-Checked Frama-C, Verified C99 Cryptograp
 subtitle: "From Rocq 9.2 models and a CompCert 3.18 translation validator to six formally verified C99 cryptographic case studies and an isolated multi-agent verification pipeline."
 summary: "A technical overview of a four-repository 2026 effort spanning formal verification of Frama-C in Rocq 9.2, a directly compilable verified Frama-C 35.0 fork, six end-to-end verified C99 cryptographic implementations, and an autonomous hybrid fuzzing and deductive verification pipeline—reported strictly from committed ledgers and JSON reports."
 date: 2026-12-19T18:00:00Z
+draft: true
 authors:
   - me
 tags:

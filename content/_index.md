@@ -64,20 +64,21 @@ sections:
         exclude_featured: false
     design:
       view: citation
-  - block: collection
-    id: post
-    content:
-      title: Technical writing
-      text: "Deep dives on formal verification of static analyzers, verified C99 cryptography, RL evaluation benchmarks, and multi-agent verification governance."
-      count: 6
-      filters:
-        folders:
-          - post
-        exclude_featured: false
-      order: desc
-    design:
-      view: article-grid
-      columns: 3
+  # Uncomment once draft posts under content/post/ are published:
+  # - block: collection
+  #   id: post
+  #   content:
+  #     title: Technical writing
+  #     text: "Deep dives on formal verification of static analyzers, verified C99 cryptography, RL evaluation benchmarks, and multi-agent verification governance."
+  #     count: 6
+  #     filters:
+  #       folders:
+  #         - post
+  #       exclude_featured: false
+  #     order: desc
+  #   design:
+  #     view: article-grid
+  #     columns: 3
   - block: collection
     id: project
     content:

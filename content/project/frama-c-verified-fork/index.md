@@ -13,9 +13,6 @@ links:
   - icon: brands/github
     name: Code
     url: https://github.com/Harvester57/Frama-C-verified-fork
-  - icon: hero/document-text
-    name: Write-up
-    url: /post/verifying-the-verifier-and-agentic-c-assurance/
 ---
 
 ![Frama-C Verified Fork architecture](architecture.svg)
